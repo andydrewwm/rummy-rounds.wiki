@@ -1,4 +1,3 @@
-# Game Engine
 Game mechanics are contained in `/backend/game-engine/` where the deck of cards, rounds, turns, and bot logic are defined.
 
 ## Deck Management
