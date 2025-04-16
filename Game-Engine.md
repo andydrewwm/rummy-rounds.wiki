@@ -9,9 +9,9 @@ Game mechanics are contained in `/backend/game-engine/` where the deck of cards,
 * Replenish deck from discard pile if empty
 
 ## Round Definitions & Validation
-`phase.ts`
-* List of all 10 phases
-* Rules for checking if a hand completes a phase
+`round.ts`
+* List of all 10 rounds
+* Rules for checking if a hand completes a round
 
 ## Turn Management
 `gameLoop.ts`
