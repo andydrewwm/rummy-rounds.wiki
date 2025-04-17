@@ -6,7 +6,6 @@ Game mechanics are contained in `/backend/game-engine/` where the deck of cards,
 * Shuffle
 * Deal cards (10 each player)
 * Draw from deck/discard
-* Replenish deck from discard pile if empty
 
 ## Round Definitions & Validation
 `round.ts`
